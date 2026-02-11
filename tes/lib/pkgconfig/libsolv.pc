@@ -1,0 +1,8 @@
+libdir=/Users/hedgehog/Desktop/MechEng_Degree/Coding_Things/leRobot/tes/lib
+includedir=/Users/hedgehog/Desktop/MechEng_Degree/Coding_Things/leRobot/tes/include
+
+Name: libsolv
+Description: Library for solving packages
+Version: 0.7.35
+Libs: -L${libdir} -lsolv
+Cflags: -I${includedir}

@@ -1,0 +1,11 @@
+prefix=/Users/hedgehog/Desktop/MechEng_Degree/Coding_Things/leRobot/tes
+exec_prefix=${prefix}
+includedir=/Users/hedgehog/Desktop/MechEng_Degree/Coding_Things/leRobot/tes/include
+libdir=/Users/hedgehog/Desktop/MechEng_Degree/Coding_Things/leRobot/tes/lib
+
+Name: Yaml-cpp
+Description: A YAML parser and emitter for C++
+Version: 0.8.0
+Requires:
+Libs: -L${libdir} -lyaml-cpp
+Cflags: -I${includedir}

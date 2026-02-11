@@ -1,0 +1,56 @@
+{
+    "arch": "arm64",
+    "build": "h8d039ee_1",
+    "build_number": 1,
+    "channel": "https://conda.anaconda.org/conda-forge",
+    "depends": [
+        "__osx >=11.0",
+        "icu >=78.1,<79.0a0",
+        "libiconv >=1.18,<2.0a0",
+        "liblzma >=5.8.1,<6.0a0",
+        "libxml2-16 2.15.1 h5ef1a60_1",
+        "libzlib >=1.3.1,<2.0a0"
+    ],
+    "extracted_package_dir": "/Users/hedgehog/Desktop/MechEng_Degree/Coding_Things/leRobot/tes/pkgs/libxml2-2.15.1-h8d039ee_1",
+    "files": [
+        "bin/xmlcatalog",
+        "bin/xmllint"
+    ],
+    "fn": "libxml2-2.15.1-h8d039ee_1.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/hedgehog/Desktop/MechEng_Degree/Coding_Things/leRobot/tes/pkgs/libxml2-2.15.1-h8d039ee_1",
+        "type": 1
+    },
+    "md5": "fd804ee851e20faca4fecc7df0901d07",
+    "name": "libxml2",
+    "package_tarball_full_path": "/Users/hedgehog/Desktop/MechEng_Degree/Coding_Things/leRobot/tes/pkgs/libxml2-2.15.1-h8d039ee_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/xmlcatalog",
+                "path_type": "hardlink",
+                "sha256": "38d956f58de0b6d651b6b9b237f6d0cf1ea902cf875833dc0eb0f743518216d4",
+                "sha256_in_prefix": "eb6661f19c82f45d0d26ccc4cb22e4e2eb0ab584e9f12350a605e9bd5ea4a689",
+                "size_in_bytes": 53728
+            },
+            {
+                "_path": "bin/xmllint",
+                "path_type": "hardlink",
+                "sha256": "46b611cd4441ff31bdd552d6ac25cdd8409e459f48226bebfb10de9a64ea90d8",
+                "sha256_in_prefix": "2778c81620913d5d9488449aa3c3ce1f6205d4c43609d879b4d046e73cff5ce1",
+                "size_in_bytes": 116368
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "libxml2==2.15.1=h8d039ee_1",
+    "sha256": "59f96fa27cce6a9a27414c5bb301eedda1a1b85cd0d8f5d68f77e46b86e7c95f",
+    "size": 40607,
+    "subdir": "osx-arm64",
+    "timestamp": 1766327501392,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libxml2-2.15.1-h8d039ee_1.conda",
+    "version": "2.15.1"
+}
